@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Graficador de Funciones (Plotter)</title>
+
+    <!-- Enlazar CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Librería Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h1>Graficador de Funciones (Plotter)</h1>
+
+<div class="container">
+
+    <label>Ingresa la función f(x):</label>
+    <input type="text" id="funcion" placeholder="Ejemplo: sin(x), x**2, cos(x)+x">
+
+    <div class="grid">
+        <div>
+            <label>Mínimo X:</label>
+            <input type="number" id="xmin" value="-10">
+        </div>
+
+        <div>
+            <label>Máximo X:</label>
+            <input type="number" id="xmax" value="10">
+        </div>
+
+        <div>
+            <label>Paso:</label>
+            <input type="number" id="paso" value="0.1" step="0.1">
+        </div>
+    </div>
+
+    <button onclick="graficar()">Graficar</button>
+
+    <canvas id="grafica" width="850" height="400"></canvas>
+</div>
+
+<!-- Enlazar el archivo JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
